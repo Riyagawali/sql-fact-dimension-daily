@@ -1,4 +1,4 @@
-.name: DuckDB SQL Pipeline
+name: DuckDB SQL Pipeline
 
 on:
   push:
